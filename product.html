@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakiet komponentów – CWStudio</title>
+<meta name="description" content="Pakiet komponentów CWStudio dla Delphi: opis, lista komponentów, instalacja i pobieranie.">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="stylesheet" href="css/site.css">
+<script>
+// Set the theme before the first paint.
+try { var t = localStorage.getItem('cws-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="" width="40" height="40"><span>CWStudio</span></a>
+    <nav aria-label="Menu">
+      <a href="index.html#products" data-i18n="navProducts">Produkty</a>
+      <a href="index.html#about" data-i18n="navAbout">O CWStudio</a>
+      <a href="index.html#history" data-i18n="navHistory">Historia</a>
+      <a href="index.html#contact" data-i18n="navContact">Kontakt</a>
+    </nav>
+    <div class="tools">
+      <button id="lang" type="button">EN</button>
+      <button id="theme" type="button" data-i18n-label="themeLabel" aria-label="Zmień motyw">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band">
+    <div class="wrap">
+      <div id="switch" class="seg" role="group" data-i18n-label="packLabel" aria-label="Pakiet"></div>
+      <div id="detail"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="catalog">
+    <div class="wrap">
+      <h2 data-i18n="catTitle">Komponenty w pakiecie</h2>
+      <p class="lead" data-i18n="catText">Karta prowadzi do dokumentacji na GitHubie.</p>
+      <div class="filters">
+        <input id="q" type="search" data-i18n-ph="searchPh" placeholder="Szukaj klasy, unitu lub funkcji" data-i18n-label="searchLabel" aria-label="Szukaj komponentu" autocomplete="off">
+        <span id="result-count" role="status"></span>
+      </div>
+      <div class="browse">
+        <div id="group-filter" role="group" data-i18n-label="groupLabel" aria-label="Kategoria"></div>
+        <div id="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="start">
+    <div class="wrap">
+      <h2 data-i18n="startTitle">Instalacja</h2>
+      <div id="install"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Czesław Włudarczyk, CWStudio</span>
+    <a href="mailto:cwstudio.kontakt@gmail.com">cwstudio.kontakt@gmail.com</a>
+    <span data-i18n="trademarks">Delphi i RAD Studio to znaki towarowe Embarcadero, a Windows – firmy Microsoft.</span>
+  </div>
+</footer>
+
+<dialog id="zoom"><button type="button" id="zoom-close" data-i18n-label="close" aria-label="Zamknij">×</button><img id="zoom-img" alt=""></dialog>
+
+<script src="data/catalog.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

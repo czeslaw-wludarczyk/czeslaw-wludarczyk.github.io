@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CWStudio – komponenty VCL i FireMonkey dla Delphi</title>
-<meta name="description" content="CWS VCL Components i CWS FMX Components: biblioteki kontrolek Delphi z wyglądem Windows 11 / WinUI 3. Kod źródłowy, dokumentacja, Win32 i Win64.">
+<title>CWStudio – pakiety komponentów dla Delphi</title>
+<meta name="description" content="CWStudio tworzy pakiety komponentów dla Delphi z wyglądem Windows 11: CWS VCL Components i CWS FMX Components. Otwarty kod źródłowy.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CWStudio – VCL and FireMonkey components for Delphi">
-<meta property="og:description" content="Open source control libraries for RAD Studio with the WinUI 3 / Windows 11 look.">
+<meta property="og:title" content="CWStudio – component packages for Delphi">
+<meta property="og:description" content="VCL and FireMonkey control packages for RAD Studio with the Windows 11 look. Open source.">
 <meta property="og:image" content="https://czeslaw-wludarczyk.github.io/assets/img/fmx/home-light.png">
 <meta property="og:url" content="https://czeslaw-wludarczyk.github.io/">
 <link rel="canonical" href="https://czeslaw-wludarczyk.github.io/">
@@ -23,12 +23,12 @@ try { var t = localStorage.getItem('cws-theme'); if (t) document.documentElement
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/img/logo.png" alt="" width="40" height="40"><span>CWStudio</span></a>
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="" width="40" height="40"><span>CWStudio</span></a>
     <nav aria-label="Menu">
-      <a href="#libraries" data-i18n="navLibs">Biblioteki</a>
-      <a href="#catalog" data-i18n="navCatalog">Komponenty</a>
-      <a href="#start" data-i18n="navStart">Instalacja</a>
-      <a href="#author" data-i18n="navAuthor">Autor</a>
+      <a href="#products" data-i18n="navProducts">Produkty</a>
+      <a href="#about" data-i18n="navAbout">O CWStudio</a>
+      <a href="#history" data-i18n="navHistory">Historia</a>
+      <a href="#contact" data-i18n="navContact">Kontakt</a>
     </nav>
     <div class="tools">
       <button id="lang" type="button">EN</button>
@@ -40,66 +40,71 @@ try { var t = localStorage.getItem('cws-theme'); if (t) document.documentElement
 </header>
 
 <main id="main">
-  <section class="intro" id="top">
+  <section class="hello">
     <div class="wrap">
-      <h1 data-i18n="heroTitle">Komponenty VCL i FireMonkey dla Delphi</h1>
-      <p data-i18n="heroText">Kontrolki z wyglądem Windows 11 / WinUI 3 dla nowych i istniejących aplikacji. Pełny kod źródłowy, licencja MIT z podaniem autora.</p>
-    </div>
-  </section>
-
-  <section class="band first" id="libraries">
-    <div class="wrap">
-      <div id="products"></div>
-      <h2 data-i18n="compareTitle">Porównanie bibliotek</h2>
-      <div class="scroll"><table id="compare"></table></div>
-    </div>
-  </section>
-
-  <section class="band alt" id="catalog">
-    <div class="wrap">
-      <h2 data-i18n="catTitle">Katalog komponentów</h2>
-      <p class="lead" data-i18n="catText">Nazwa klasy prowadzi do dokumentacji na GitHubie.</p>
-      <div class="filters">
-        <input id="q" type="search" data-i18n-ph="searchPh" placeholder="Szukaj klasy, unitu lub funkcji" data-i18n-label="searchLabel" aria-label="Szukaj komponentu" autocomplete="off">
-        <div class="seg" id="lib-filter" role="group" data-i18n-label="libLabel" aria-label="Biblioteka"></div>
-        <span id="result-count" role="status"></span>
-      </div>
-      <div class="browse">
-        <div id="group-filter" role="group" data-i18n-label="groupLabel" aria-label="Kategoria"></div>
-        <div id="list"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="start">
-    <div class="wrap">
-      <div class="head">
-        <h2 data-i18n="startTitle">Instalacja</h2>
-        <div class="seg" id="install-filter" role="group" data-i18n-label="libLabel" aria-label="Biblioteka"></div>
-      </div>
-      <div id="install"></div>
-    </div>
-  </section>
-
-  <section class="band alt" id="author">
-    <div class="wrap cols">
-      <div class="person">
-        <img src="assets/img/logo.png" alt="CW Studio" width="96" height="96">
-        <div>
-          <h2>Czesław Włudarczyk</h2>
-          <p data-i18n="authorText">Programista Delphi, autor bibliotek CWStudio.</p>
-          <div class="row">
-            <a class="btn" href="https://github.com/czeslaw-wludarczyk">GitHub</a>
-            <a class="btn" href="https://paypal.me/czeslaw80" data-i18n="authorDonate">Wesprzyj przez PayPal</a>
-          </div>
+      <div>
+        <h1 data-i18n="homeTitle">CWStudio tworzy komponenty dla programistów Delphi</h1>
+        <p data-i18n="homeText">Gotowe pakiety kontrolek, które dają aplikacjom VCL i FireMonkey wygląd Windows 11. Instalujesz pakiet, kładziesz komponent na formularzu i pracujesz jak dotąd.</p>
+        <div class="row">
+          <a class="btn main" href="#products" data-i18n="homeProducts">Zobacz produkty</a>
+          <a class="btn" href="#about" data-i18n="homeAbout">Poznaj CWStudio</a>
         </div>
       </div>
+      <img src="assets/img/logo-large.png" width="300" height="300" alt="Logo CW Studio">
+    </div>
+  </section>
+
+  <section class="band alt" id="products">
+    <div class="wrap">
+      <h2 data-i18n="productsTitle">Produkty</h2>
+      <p class="lead" data-i18n="productsText">Każdy pakiet to osobna biblioteka z kodem źródłowym, instalacją w RAD Studio i dokumentacją.</p>
+      <div id="packs"></div>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap about">
       <div>
-        <h3 data-i18n="issuesTitle">Zgłoszenia błędów i propozycje</h3>
-        <ul id="issues"></ul>
-        <h3 data-i18n="creditTitle">Wymagana informacja o autorze</h3>
-        <p data-i18n="creditText">Aplikacja korzystająca z komponentów podaje autora w widocznym miejscu, np. w oknie „O programie”:</p>
-        <blockquote data-i18n="creditQuote">Aplikacja używa komponentów CWStudio, autor: Czesław Włudarczyk</blockquote>
+        <h2 data-i18n="aboutTitle">O CWStudio</h2>
+        <p data-i18n="about1">Za CWStudio stoi Czesław Włudarczyk, programista z Polski. Projekt ruszył w styczniu 2026. Pierwsza wersja pakietu VCL miała 13 komponentów, od przycisku i pola edycji po kalendarz.</p>
+        <p data-i18n="about2">Cel od początku jest ten sam: aplikacja napisana w Delphi ma wyglądać w Windows 11 jak u siebie, bez porzucania istniejącego kodu i bez przesiadki na inne narzędzia.</p>
+        <p data-i18n="about3">Dziś to dwa pakiety, dla VCL i dla FireMonkey, rozwijane równolegle i udostępniane z pełnym kodem.</p>
+        <blockquote>
+          <span data-i18n="quote">Warto dzielić się wiedzą, bo dzięki temu rozwijamy się razem i osiągamy najwyższe cele.</span>
+          <cite>Czesław Włudarczyk</cite>
+        </blockquote>
+      </div>
+      <dl>
+        <div><dt data-i18n="way1">Wierność wzorcowi</dt><dd data-i18n="way1t">Kolory pochodzą z tokenów Fluent UI v9 i WinUI 3, a kontrolki FMX są porównywane z aplikacją WinUI Gallery.</dd></div>
+        <div><dt data-i18n="way2">Wygoda w IDE</dt><dd data-i18n="way2t">Komponenty mają własne edytory w czasie projektowania: kolumn, pozycji menu, sekcji, ikon.</dd></div>
+        <div><dt data-i18n="way3">Otwarty kod</dt><dd data-i18n="way3t">Licencja MIT z podaniem autora. Pakietów można używać także w projektach komercyjnych.</dd></div>
+        <div><dt data-i18n="way4">Stały rozwój</dt><dd data-i18n="way4t">Ponad 70 wersji pakietu VCL opisanych w dzienniku zmian od początku 2026 roku.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band alt" id="history">
+    <div class="wrap">
+      <h2 data-i18n="historyTitle">Historia</h2>
+      <ol class="time">
+        <li><b data-i18n="h1">Styczeń 2026</b><span data-i18n="h1t">Pierwsze komponenty VCL i moduł kolorów Fluent dla motywu jasnego i ciemnego.</span></li>
+        <li><b data-i18n="h2">Czerwiec 2026</b><span data-i18n="h2t">Pakiet VCL na licencji MIT, publicznie na GitHubie. Dochodzą siatki, listy i menu.</span></li>
+        <li><b data-i18n="h3">Listopad 2026</b><span data-i18n="h3t">Wydania VCL z pakietem GetIt: instalacja wprost z RAD Studio.</span></li>
+        <li><b data-i18n="h4">Grudzień 2026</b><span data-i18n="h4t">Drugi produkt: publiczne wydanie pakietu FMX w stylu WinUI 3.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2 data-i18n="contactTitle">Kontakt</h2>
+        <p class="lead" data-i18n="contactText">Pytanie o komponenty, pomysł na nową kontrolkę albo współpraca: napisz. Błędy najlepiej zgłaszać na GitHubie danego pakietu.</p>
+      </div>
+      <div class="row">
+        <a class="btn main" href="mailto:cwstudio.kontakt@gmail.com">cwstudio.kontakt@gmail.com</a>
+        <a class="btn" href="https://github.com/czeslaw-wludarczyk">GitHub</a>
+        <a class="btn" href="https://paypal.me/czeslaw80" data-i18n="donate">Wesprzyj przez PayPal</a>
       </div>
     </div>
   </section>
@@ -108,16 +113,9 @@ try { var t = localStorage.getItem('cws-theme'); if (t) document.documentElement
 <footer>
   <div class="wrap">
     <span>© 2026 Czesław Włudarczyk, CWStudio</span>
-    <span id="updated"></span>
     <span data-i18n="trademarks">Delphi i RAD Studio to znaki towarowe Embarcadero, a Windows – firmy Microsoft.</span>
   </div>
 </footer>
-
-<dialog id="zoom"><button type="button" id="zoom-close" data-i18n-label="close" aria-label="Zamknij">×</button><img id="zoom-img" alt=""></dialog>
-
-<noscript><p class="noscript">Katalog wymaga JavaScriptu. / The catalog needs JavaScript.
-<a href="https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library">VCL</a> ·
-<a href="https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library">FMX</a></p></noscript>
 
 <script src="data/catalog.js"></script>
 <script src="js/icons.js"></script>

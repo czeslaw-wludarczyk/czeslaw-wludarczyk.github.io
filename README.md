@@ -12,8 +12,8 @@ i odświeża `data\` oraz `assets\`: wersje, listę komponentów z unitu rejestr
   Opis pochodzi z README biblioteki; własny, dwujęzyczny wpisz w `descriptions` w `catalog\<id>.json`.
 - **Nowa biblioteka**: skopiuj `catalog\_template.json` i wypełnij. Zapisz go jako `catalog\<id>.json`
   albo jako `cws-site.json` w folderze biblioteki w Catalog Repository (zostanie wykryty sam).
-  Sekcja na stronie, pozycja w menu, filtr i blok instalacji powstają automatycznie.
-- **Tabela porównania**: wiersze z pola `facts` w manifeście; ta sama etykieta łączy biblioteki w jednym wierszu.
+  Karta produktu i podstrona pakietu powstają automatycznie.
+- **Dane techniczne pakietu**: pole `facts` w manifeście.
 - **Nowa kategoria palety**: dodaj jej polską i angielską nazwę w `catalog\groups.json`.
 
 Inny folder Catalog Repository: `Update-Catalog.bat -CatalogRepository "D:\Sciezka"`.
@@ -22,7 +22,8 @@ Inny folder Catalog Repository: `Update-Catalog.bat -CatalogRepository "D:\Sciez
 
 | Plik | Rola |
 | --- | --- |
-| `index.html` | układ strony i polskie teksty |
+| `index.html` | strona główna: CWStudio, produkty, historia, kontakt (polskie teksty) |
+| `product.html` | podstrona pakietu, np. `product.html?id=vcl` |
 | `js\site.js` | teksty angielskie, sekcje bibliotek, wyszukiwarka |
 | `js\icons.js` | ikony na kartach, dobierane po nazwie klasy; nowy komponent bez wzorca dostaje ikonę kategorii |
 | `css\site.css` | wygląd |
