@@ -1,0 +1,15 @@
+{
+  "CWStudio_Shapes": { "pl": "Kształty", "en": "Shapes" },
+  "CWStudio_Panels": { "pl": "Panele", "en": "Panels" },
+  "CWStudio_Buttons": { "pl": "Przyciski", "en": "Buttons" },
+  "CWStudio_Edits": { "pl": "Pola edycji", "en": "Edits" },
+  "CWStudio_DateTime": { "pl": "Data i czas", "en": "Date and time" },
+  "CWStudio_ProgressBars": { "pl": "Wskaźniki postępu", "en": "Progress" },
+  "CWStudio_Menus": { "pl": "Menu i nawigacja", "en": "Menus and navigation" },
+  "CWStudio_ScrollBoxes": { "pl": "Kontenery przewijane", "en": "Scroll boxes" },
+  "CWStudio_Forms": { "pl": "Formularze i okna", "en": "Forms and windows" },
+  "CWStudio_ListBoxes": { "pl": "Listy", "en": "Lists" },
+  "CWStudio_Grids": { "pl": "Siatki i tabele", "en": "Grids and tables" },
+  "CWStudio_Labels": { "pl": "Etykiety", "en": "Labels" },
+  "CWStudio_Miscellaneous": { "pl": "Różne", "en": "Miscellaneous" }
+}

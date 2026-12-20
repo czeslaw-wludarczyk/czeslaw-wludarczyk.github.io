@@ -1,0 +1,172 @@
+/* Neutral surfaces; the brown of the CW Studio logo is only an accent. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #171513);
+  --alt: light-dark(#f6f5f3, #1e1b19);
+  --ink: light-dark(#1f1b18, #ece8e4);
+  --soft: light-dark(#5f5852, #aea69f);
+  --line: light-dark(#dedad5, #38332f);
+  --accent: light-dark(#6b4426, #d9b48a);
+  --on-accent: light-dark(#ffffff, #1f1611);
+  --hover: light-dark(#ece7e1, #2b2621);
+  --card: light-dark(#ffffff, #211d1a);
+  --glow1: light-dark(#e3c39b99, #7a523066);
+  --glow2: light-dark(#f0dcbf99, #5a3c2459);
+  --glow3: light-dark(#d9b48a73, #6b44264d);
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
+
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-padding-top: 72px }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+h1, h2, h3 { margin: 0; line-height: 1.2; font-weight: 600 }
+h1 { font-size: clamp(30px, 3.4vw, 42px); letter-spacing: -.015em }
+h2 { font-size: 26px; letter-spacing: -.01em }
+h3 { font-size: 17px }
+p { margin: 0; max-width: 72ch }
+a { color: var(--accent); text-underline-offset: 3px }
+img { max-width: 100%; height: auto; display: block }
+button, input { font: inherit; color: inherit }
+button { cursor: pointer }
+:focus-visible { outline: 2px solid light-dark(#1b6fd0, #7cb8ff); outline-offset: 2px }
+table { border-collapse: collapse; width: 100% }
+th { text-align: left; font-weight: 600 }
+
+.wrap { max-width: 1200px; margin-inline: auto }
+.band { padding: 64px max(4vw, 16px) }
+.band.first { padding-top: 0 }
+.alt { background: color-mix(in srgb, var(--alt) 55%, transparent); border-block: 1px solid var(--line) }
+.lead { color: var(--soft); margin-top: 6px }
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px }
+.scroll { overflow-x: auto }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 32px 64px }
+.skip { position: absolute; left: -999px }
+.skip:focus { left: 16px; top: 12px; z-index: 20; background: #fff; color: #000; padding: 10px 16px }
+.noscript { padding: 24px }
+
+.btn { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 16px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none }
+.btn:hover { background: var(--hover) }
+.btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent) }
+.btn.main:hover { background: light-dark(#54341c, #e6c7a3) }
+
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--bg) }
+.seg button { min-height: 40px; padding: 0 16px; border: 0; background: none }
+.seg button + button { border-left: 1px solid var(--line) }
+.seg button:hover { background: var(--hover) }
+.seg button[aria-pressed=true] { background: var(--accent); color: var(--on-accent) }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 10; padding: 8px max(4vw, 16px); background: color-mix(in srgb, var(--bg) 62%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); border-bottom: 1px solid var(--line) }
+.top .wrap { display: flex; align-items: center; gap: 8px 24px }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 600; color: inherit; text-decoration: none }
+.top nav { display: flex; margin-left: auto }
+.top nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: inherit; text-decoration: none; font-size: 15px }
+.top nav a:hover { color: var(--accent); text-decoration: underline }
+.tools { display: flex }
+.tools button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 4px; background: none; font-size: 15px }
+.tools button:hover { background: var(--hover) }
+
+.intro { padding: 56px max(4vw, 16px) 40px }
+.intro p { margin-top: 12px; font-size: 18px; color: var(--soft) }
+
+/* products */
+#products { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 40px; margin-bottom: 64px }
+.product { display: flex; flex-direction: column; scroll-margin-top: 80px }
+.product h2 { margin-top: 20px }
+.product .version { color: var(--soft); font-size: 15px; margin-top: 2px }
+.product .sum { margin-top: 12px }
+.product .row { margin-top: auto; padding-top: 18px }
+.shot { display: block; width: 100%; aspect-ratio: 16/10; padding: 0; border: 1px solid var(--line); border-radius: 4px; background: var(--alt); overflow: hidden; cursor: zoom-in }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: left top }
+.thumbs { display: flex; gap: 6px; margin-top: 8px }
+.thumbs button { flex: 0 1 72px; padding: 0; border: 1px solid var(--line); border-radius: 3px; background: none; overflow: hidden }
+.thumbs button[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) }
+.thumbs img { width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: left top }
+
+#compare { margin-top: 16px; min-width: 520px }
+#compare th, #compare td { padding: 10px 16px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top }
+#compare thead th, #compare thead td { border-bottom: 2px solid var(--ink) }
+#compare tbody th { width: 22%; font-weight: 400; color: var(--soft) }
+
+/* catalog */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0 }
+.filters input { flex: 0 1 380px; min-height: 42px; padding: 0 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg) }
+#result-count { color: var(--soft); font-size: 15px }
+.browse { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 40px; align-items: start }
+#group-filter { position: sticky; top: 76px; display: flex; flex-direction: column }
+#group-filter button { display: flex; justify-content: space-between; gap: 12px; min-height: 36px; align-items: center; padding: 0 10px; border: 0; border-radius: 4px; background: none; text-align: left; font-size: 15px }
+#group-filter button:hover { background: var(--hover) }
+#group-filter button[aria-pressed=true] { font-weight: 600; color: var(--accent); background: var(--hover) }
+#group-filter small { font-size: 14px; font-weight: 400; color: var(--soft) }
+.group + .group { margin-top: 32px }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 12px; margin-top: 12px }
+.card { display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s }
+.card:hover { border-color: var(--accent); box-shadow: 0 4px 14px light-dark(#4a301c1f, #00000066) }
+.card b { font-weight: 600; color: var(--accent); overflow-wrap: anywhere }
+.card .title { display: flex; align-items: center; gap: 12px; margin-bottom: 2px }
+.card svg { flex: none; width: 38px; height: 38px; padding: 8px; border-radius: 6px; background: light-dark(#f3e9db, #352a20); color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round }
+.card svg .fill { fill: currentColor; stroke: none }
+.card span { font-size: 15px; line-height: 1.45 }
+.card small { display: flex; align-items: baseline; gap: 8px; margin-top: auto; padding-top: 6px; font-size: 13px; color: var(--soft); overflow-wrap: anywhere }
+.card i { flex: none; padding: 0 6px; border: 1px solid var(--line); border-radius: 3px; font-style: normal; font-weight: 600 }
+.empty { padding: 24px 0; color: var(--soft) }
+
+/* installation */
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px }
+#install { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px }
+#install ol, #install ul { margin: 10px 0 28px; padding-left: 20px }
+#install li { margin-bottom: 6px; overflow-wrap: anywhere }
+#install .lic { color: var(--soft); font-size: 15px; margin-top: 12px }
+pre { margin: 10px 0 0; padding: 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--alt); font: 14px/1.55 "Cascadia Mono", Consolas, monospace }
+code { font: inherit }
+
+/* author */
+.person { display: flex; gap: 24px; align-items: flex-start }
+.person img { flex: none }
+.person p { color: var(--soft); margin-top: 6px }
+#issues { margin: 8px 0 24px; padding-left: 20px }
+#issues li { margin-bottom: 4px }
+blockquote { margin: 10px 0 0; padding: 10px 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg) }
+#author h3 + p { margin-top: 8px }
+
+footer { padding: 24px max(4vw, 16px); font-size: 14px; color: var(--soft) }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px }
+
+dialog { max-width: 96vw; max-height: 96vh; padding: 0; border: 0; border-radius: 4px; background: #000; overflow: auto }
+dialog::backdrop { background: #000000c7 }
+#zoom-close { position: sticky; top: 8px; float: right; margin: 8px 8px -52px; z-index: 1; width: 44px; height: 44px; border: 0; border-radius: 4px; background: #000000b3; color: #fff; font-size: 24px }
+
+@media (max-width: 860px) {
+  .browse { grid-template-columns: minmax(0, 1fr); gap: 20px }
+  #group-filter { position: static; flex-direction: row; flex-wrap: wrap; gap: 4px }
+  #group-filter button { border: 1px solid var(--line) }
+}
+@media (max-width: 680px) {
+  .band { padding-block: 44px }
+  .top .wrap { flex-wrap: wrap; gap: 0 }
+  .tools { margin-left: auto }
+  .top nav { order: 3; width: 100%; margin: 0 -8px }
+  .top nav a { padding: 0 8px }
+  html { scroll-padding-top: 108px }
+  .filters input { flex: 1 1 100% }
+}
+
+/* background: warm light in the colours of the logo, drifting very slowly */
+body::before {
+  content: ""; position: fixed; inset: -25%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(closest-side, var(--glow1), transparent) 100% 0 / 70% 75% no-repeat,
+    radial-gradient(closest-side, var(--glow2), transparent) 0 45% / 65% 70% no-repeat,
+    radial-gradient(closest-side, var(--glow3), transparent) 85% 100% / 60% 60% no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: drift 36s ease-in-out infinite alternate; will-change: transform }
+}
+@keyframes drift {
+  from { transform: translate(5%, -4%) scale(1) }
+  to { transform: translate(-7%, 6%) scale(1.12) }
+}

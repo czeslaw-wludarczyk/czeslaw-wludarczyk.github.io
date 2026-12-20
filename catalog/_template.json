@@ -1,0 +1,42 @@
+{
+  "id": "mylib",
+  "order": 3,
+  "name": "CWS My Components",
+  "framework": "VCL",
+  "folder": "MyLibraryFolder",
+  "repo": "github-user/RepositoryName",
+  "branch": "master",
+  "registerUnit": "Source/MyLib_Reg.pas",
+  "versionFile": "Source/MyLib_Version.pas",
+  "versionRegex": "Version\\w*\\s*=\\s*'(\\d+\\.\\d+\\.\\d+)'",
+  "readme": "README.md",
+  "iconDir": "Gfx",
+  "iconMap": { "TCWSExample": "IrregularName.bmp" },
+  "classPrefix": "TCWS",
+  "logo": "Gfx/Logo.png",
+  "images": [
+    { "src": "Gfx/Screenshots/dark.png", "alt": { "pl": "Opis obrazu", "en": "Image description" }, "theme": "dark" },
+    { "src": "Gfx/Screenshots/light.png", "alt": { "pl": "Opis obrazu", "en": "Image description" }, "theme": "light" }
+  ],
+  "video": "https://youtu.be/XXXXXXXXXXX",
+  "download": "https://github.com/github-user/RepositoryName/releases/latest",
+  "license": { "pl": "MIT", "en": "MIT" },
+  "tagline": { "pl": "Krótkie hasło", "en": "Short tagline" },
+  "facts": [
+    { "label": { "pl": "RAD Studio", "en": "RAD Studio" }, "value": { "pl": "13", "en": "13" } },
+    { "label": { "pl": "Platformy", "en": "Platforms" }, "value": { "pl": "Win32, Win64", "en": "Win32, Win64" } }
+  ],
+  "summary": { "pl": "Dłuższy opis biblioteki.", "en": "Longer description of the library." },
+  "requirements": { "pl": ["Wymaganie 1"], "en": ["Requirement 1"] },
+  "install": { "pl": ["Krok 1"], "en": ["Step 1"] },
+  "code": "uses\n  MyUnit;\n\nbegin\nend;",
+  "docsDefaultAnchor": "components",
+  "docsAnchors": { "TCWSExample": "heading-anchor-in-readme" },
+  "groups": { "MyPalettePage": { "pl": "Moja strona", "en": "My page" } },
+  "extraComponents": [
+    { "name": "TCWSNotOnPalette", "group": "MyPalettePage", "unit": "MyUnit", "anchor": "optional-readme-anchor" }
+  ],
+  "descriptions": {
+    "TCWSExample": { "pl": "Krótki opis jednym zdaniem.", "en": "Short one-sentence description." }
+  }
+}

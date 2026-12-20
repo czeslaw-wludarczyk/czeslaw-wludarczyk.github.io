@@ -1,0 +1,139 @@
+{
+  "id": "fmx",
+  "order": 2,
+  "name": "CWS FMX Components",
+  "framework": "FMX",
+  "folder": "CWStudio-FMX-Components-Library",
+  "repo": "czeslaw-wludarczyk/CWStudio-FMX-Components-Library",
+  "branch": "master",
+  "registerUnit": "Source/Design/CWSFMX.WinUI.Reg.pas",
+  "versionFile": "Source/CWSFMX.WinUI.Version.pas",
+  "readme": "README.md",
+  "iconDir": "Gfx/Icons",
+  "iconMap": {},
+  "classPrefix": "TCWSFMX",
+  "images": [
+    { "src": "Docs/Images/demo.gif", "alt": { "pl": "Aplikacja demo z tłem Mica: strona główna, sortowanie tabeli, SectionProgress i przełączenie z motywu ciemnego na jasny", "en": "The demo application with the Mica backdrop: home page, sorting a table, SectionProgress and the switch from the dark to the light theme" }, "theme": "any" },
+    { "src": "Docs/Images/home-dark.png", "alt": { "pl": "Strona główna, motyw ciemny", "en": "Home page, dark theme" }, "theme": "dark" },
+    { "src": "Docs/Images/home-light.png", "alt": { "pl": "Strona główna, motyw jasny", "en": "Home page, light theme" }, "theme": "light" },
+    { "src": "Docs/Images/sections-dark.png", "alt": { "pl": "TCWSFMXSectionProgress: pasek, wykres kołowy, pierścień, paski i linie", "en": "TCWSFMXSectionProgress: bar, pie, ring, bars and lines" }, "theme": "dark" },
+    { "src": "Docs/Images/tablecells-light.png", "alt": { "pl": "TCWSFMXTableView z awatarami, ocenami, postępem i przyciskami w komórkach", "en": "TCWSFMXTableView with avatars, ratings, progress and buttons in cells" }, "theme": "light" },
+    { "src": "Docs/Images/settings-dark.png", "alt": { "pl": "TCWSFMXSettingsCard i TCWSFMXSettingsExpander", "en": "TCWSFMXSettingsCard and TCWSFMXSettingsExpander" }, "theme": "dark" },
+    { "src": "Docs/Images/dialog-light.png", "alt": { "pl": "TCWSFMXContentDialog z formularzem logowania", "en": "TCWSFMXContentDialog with a sign-in form" }, "theme": "light" }
+  ],
+  "video": "https://youtu.be/SeDfsjH6dpA",
+  "license": { "pl": "MIT z wymogiem przypisania autorstwa", "en": "MIT with attribution requirement" },
+  "tagline": {
+    "pl": "Komponenty FireMonkey w stylu WinUI 3 / Windows 11",
+    "en": "FireMonkey components with the WinUI 3 / Windows 11 look"
+  },
+  "facts": [
+    { "label": { "pl": "RAD Studio", "en": "RAD Studio" }, "value": { "pl": "13", "en": "13" } },
+    { "label": { "pl": "Platformy", "en": "Platforms" }, "value": { "pl": "Win32, Win64", "en": "Win32, Win64" } },
+    { "label": { "pl": "System", "en": "Operating system" }, "value": { "pl": "Windows; tło Mica od Windows 11 22H2", "en": "Windows; Mica backdrop from Windows 11 22H2" } },
+    { "label": { "pl": "Instalacja", "en": "Installation" }, "value": { "pl": "Skrypt Install.bat lub ręcznie", "en": "Install.bat script or manual" } }
+  ],
+  "summary": {
+    "pl": "Kontrolki FireMonkey odwzorowujące WinUI 3: formularz z własnym paskiem tytułu i tłem Mica, NavigationView, ContentDialog, TableView i ListView z trybem wirtualnym, pola edycji oraz selektory daty i czasu. W zestawie aplikacja demo.",
+    "en": "FireMonkey controls modelled on WinUI 3: a form with a custom title bar and Mica backdrop, NavigationView, ContentDialog, TableView and ListView with a virtual mode, edit controls, date and time pickers. A demo application is included."
+  },
+  "requirements": {
+    "pl": [
+      "RAD Studio 13 (Delphi z frameworkiem FireMonkey); IDE musi być zamknięte podczas instalacji, a repozytorium może leżeć w dowolnym folderze (klon Git lub kopia).",
+      "Platformy: Win32 i Win64 (Windows).",
+      "Własny pasek tytułu jest zaimplementowany tylko dla Windows; na innych platformach formularz używa natywnego paska.",
+      "Tło Mica / Mica Alt / Acrylic wymaga Windows 11 22H2 lub nowszego; starsze systemy pokazują jednolity kolor motywu.",
+      "Wymagane przypisanie autorstwa: aplikacja zbudowana z komponentami CWStudio musi w widocznym miejscu (np. w oknie „O programie”) wymienić autora, na przykład: „Uses CWStudio components by Czesław Włudarczyk”."
+    ],
+    "en": [
+      "RAD Studio 13 (Delphi with the FireMonkey framework); the IDE must be closed during installation, and the repository can be in any folder (a Git clone or a copy).",
+      "Platforms: Win32 and Win64 (Windows).",
+      "The custom title bar chrome is implemented only for Windows; on other platforms the form uses the native caption.",
+      "The Mica / Mica Alt / Acrylic backdrop needs Windows 11 22H2 or newer; older systems show the solid theme color.",
+      "Attribution required: an application built with CWStudio components has to name the author somewhere visible, for example in its About box: \"Uses CWStudio components by Czesław Włudarczyk\"."
+    ]
+  },
+  "install": {
+    "pl": [
+      "Zamknij RAD Studio i uruchom Install.bat (lub powershell -NoProfile -ExecutionPolicy Bypass -File Install.ps1) w folderze repozytorium.",
+      "Skrypt buduje CWSFMXComponents (runtime) i dclCWSFMXComponents (design-time) dla Win32 i Win64 przez msbuild.",
+      "Skrypt rejestruje pakiet projektowy w 32- i 64-bitowym IDE oraz dodaje <repo>\\Lib\\$(Platform)\\Release do Library Path i <repo>\\Source do Browsing Path.",
+      "Ręcznie: otwórz CWSFMXComponents.groupproj, zbuduj CWSFMXComponents dla Win32 (i Win64), kliknij prawym przyciskiem dclCWSFMXComponents (Win32) i wybierz Install, a potem dodaj <repo>\\Source do Library Path."
+    ],
+    "en": [
+      "Close RAD Studio and run Install.bat (or powershell -NoProfile -ExecutionPolicy Bypass -File Install.ps1) in the repository folder.",
+      "The script builds CWSFMXComponents (runtime) and dclCWSFMXComponents (design time) for Win32 and Win64 with msbuild.",
+      "It registers the design-time package for the 32-bit and the 64-bit IDE and adds <repo>\\Lib\\$(Platform)\\Release to the Library Path and <repo>\\Source to the Browsing Path.",
+      "Manual: open CWSFMXComponents.groupproj, build CWSFMXComponents for Win32 (and Win64), right-click dclCWSFMXComponents (Win32) and choose Install, then add <repo>\\Source to the Library Path."
+    ]
+  },
+  "code": "uses CWSFMX.WinUI.Form, CWSFMX.WinUI.TitleBar, CWSFMX.WinUI.Theme;\n\ntype\n  TMainForm = class(TCWSFMXFormWinUI)   // instead of TForm\n\nProgress := TCWSFMXSectionProgress.Create(Self);\nProgress.Parent := Self;\nProgress.SetBounds(16, 16, 760, 64);\nProgress.Sections.Add('New', 52);\nProgress.Sections.Add('Accepted', 27);\nProgress.Sections.Add('Reserve list', 13, TAlphaColors.Gold);\nProgress.Sections.Add('Rejected', 8);",
+  "docsAnchors": {
+    "TCWSFMXTitleBar": "tcwsfmxformwinui",
+    "TCWSFMXPopupMenu": "tcwsfmxmenubar"
+  },
+  "groups": {},
+  "extraComponents": [
+    { "name": "TCWSFMXFormWinUI", "group": "CWStudio_Forms", "unit": "CWSFMX.WinUI.Form", "anchor": "tcwsfmxformwinui" },
+    { "name": "TCWSFMXPage", "group": "CWStudio_Menus", "anchor": "tcwsfmxframe-tcwsfmxpage" },
+    { "name": "TCWSFMXDialogForm", "group": "CWStudio_Forms", "anchor": "a-dialog-designed-as-a-form-tcwsfmxdialogform" }
+  ],
+  "descriptions": {
+    "TCWSFMXFormWinUI": { "pl": "Formularz z własnym paskiem tytułu WinUI 3, obsługą motywu i koloru akcentu oraz tłem Mica lub Acrylic.", "en": "Form with a custom WinUI 3 title bar, theme and accent color control, and a Mica or Acrylic backdrop." },
+    "TCWSFMXPage": { "pl": "Formularz-strona pokazywana wewnątrz TCWSFMXFrame, ze zdarzeniami nawigacji i buforowaniem.", "en": "Page form shown inside a TCWSFMXFrame, with navigation events and caching." },
+    "TCWSFMXDialogForm": { "pl": "Formularz projektowany jak każdy inny, pokazywany jako okno dialogowe w stylu WinUI 3 ContentDialog.", "en": "Form designed like any other form and shown as a WinUI 3 ContentDialog style dialog." },
+    "TCWSFMXButton": { "pl": "Przycisk WinUI 3 w stylach standardowym, akcentowym i subtelnym, z ikoną z glifu, SVG lub listy obrazów.", "en": "WinUI 3 button in standard, accent and subtle styles, with glyph, SVG or image-list icons." },
+    "TCWSFMXRepeatButton": { "pl": "Przycisk powtarzający OnClick w ustawionych odstępach, dopóki jest wciśnięty.", "en": "Button that repeats OnClick at a set interval while it is held down." },
+    "TCWSFMXDropDownButton": { "pl": "Przycisk ze strzałką, który rozwija menu WinUI MenuFlyout.", "en": "Button with a chevron that drops down a WinUI MenuFlyout." },
+    "TCWSFMXToggleButton": { "pl": "Przycisk zachowujący stan wciśnięcia, ze stanami: wyłączony, włączony i pośredni.", "en": "Button that stays pressed, with unchecked, checked and indeterminate states." },
+    "TCWSFMXHyperlinkButton": { "pl": "Przycisk w formie łącza z subtelnym tłem, otwierający adres URI w domyślnej aplikacji.", "en": "Link-style button with subtle backgrounds that opens a URI in the default application." },
+    "TCWSFMXSplitButton": { "pl": "Przycisk z akcją główną i osobną częścią rozwijającą menu lub siatkę wyboru.", "en": "Button with a primary action and a separate drop-down part for a menu or a grid flyout." },
+    "TCWSFMXToggleSplitButton": { "pl": "SplitButton, którego część główna przełącza stan zaznaczenia, z opcjonalną siatką ikon.", "en": "SplitButton whose primary part toggles a checked state, with an optional grid of icons." },
+    "TCWSFMXCheckBox": { "pl": "Pole wyboru WinUI 3 z animowanym znacznikiem i opcjonalnym trzecim stanem.", "en": "WinUI 3 check box with an animated check mark and an optional third state." },
+    "TCWSFMXToggleSwitch": { "pl": "Przełącznik WinUI 3 z przeciąganą gałką, nagłówkiem i tekstami włączony / wyłączony.", "en": "WinUI 3 toggle switch with a draggable knob, header and On / Off text." },
+    "TCWSFMXSlider": { "pl": "Suwak WinUI 3 ze znacznikami, krokami, orientacją pionową i obsługą klawiatury.", "en": "WinUI 3 slider with ticks, steps, vertical orientation and keyboard control." },
+    "TCWSFMXRadioButton": { "pl": "Przycisk radiowy WinUI 3 z wyborem opartym na nazwie grupy.", "en": "WinUI 3 radio button with selection based on a group name." },
+    "TCWSFMXRadioButtons": { "pl": "Grupa przycisków radiowych WinUI 3 z nagłówkiem, wieloma kolumnami i nawigacją strzałkami.", "en": "WinUI 3 radio button group with a header, multiple columns and arrow-key navigation." },
+    "TCWSFMXRatingControl": { "pl": "Kontrolka oceny gwiazdkami z połówkami, podpisem i podglądem po najechaniu.", "en": "Star rating control with half-star values, a caption and hover preview." },
+    "TCWSFMXRailButton": { "pl": "Przycisk paska nawigacji z ikoną nad krótką etykietą, jak w aplikacji Microsoft Store.", "en": "Navigation rail button with an icon above a short label, as in the Microsoft Store app." },
+    "TCWSFMXProgressBar": { "pl": "Pasek postępu WinUI 3 w trybie określonym i nieokreślonym, ze stanami wstrzymania i błędu.", "en": "WinUI 3 progress bar with determinate and indeterminate modes and paused and error states." },
+    "TCWSFMXProgressRing": { "pl": "Pierścień postępu WinUI 3, określony lub nieokreślony, z zaokrąglonymi końcami.", "en": "WinUI 3 progress ring, determinate or indeterminate, with round caps." },
+    "TCWSFMXProgressGauge": { "pl": "Kołowy wskaźnik postępu jako pierścień lub półpierścień, z segmentami i tekstem wartości.", "en": "Circular determinate gauge as a ring or half ring, with segments and value text." },
+    "TCWSFMXSectionProgress": { "pl": "Wskaźnik postępu podzielony na nazwane, kolorowe sekcje: pasek, wykres kołowy lub pierścień z legendą.", "en": "Progress control split into named, colored sections, as bar, pie or ring, with a legend." },
+    "TCWSFMXTextBox": { "pl": "Jednowierszowe pole tekstowe WinUI 3 z nagłówkiem, podpowiedzią i przyciskiem czyszczenia.", "en": "WinUI 3 single-line text box with header, placeholder and clear button." },
+    "TCWSFMXPasswordBox": { "pl": "Pole hasła WinUI 3 z przyciskiem podglądu i ochroną schowka.", "en": "WinUI 3 password box with a reveal button and clipboard protection." },
+    "TCWSFMXNumberBox": { "pl": "Numeryczne pole tekstowe z obliczaniem wyrażeń, zakresem, krokiem i opcjonalnymi przyciskami.", "en": "Numeric text box with expression evaluation, range, steps and optional spin buttons." },
+    "TCWSFMXAutoSuggestBox": { "pl": "Pole tekstowe z listą podpowiedzi rozwijaną podczas pisania.", "en": "Text box with a drop-down list of suggestions that appears while the user types." },
+    "TCWSFMXMemo": { "pl": "Wielowierszowe pole tekstowe WinUI 3 z paskami Fluent, zawijaniem wierszy i nagłówkiem.", "en": "Multi-line WinUI 3 text box with Fluent scroll bars, wrapping and a header." },
+    "TCWSFMXComboBox": { "pl": "ComboBox WinUI 3 z listą rozwijaną w stylu motywu, zamknięty lub edytowalny.", "en": "WinUI 3 combo box with a themed drop-down list, closed or editable." },
+    "TCWSFMXColorPicker": { "pl": "Selektor koloru WinUI 3 ze spektrum, suwakami, polami RGB/HSV, hex i obsługą przezroczystości.", "en": "WinUI 3 color picker with a spectrum, sliders, RGB/HSV and hex inputs and alpha support." },
+    "TCWSFMXCalendarView": { "pl": "Kalendarz WinUI 3 z widokami miesiąca, roku i dekady oraz animowaną nawigacją.", "en": "WinUI 3 calendar with month, year and decade views and animated navigation." },
+    "TCWSFMXCalendarDatePicker": { "pl": "Pole daty otwierające kalendarz; wybór dnia ustawia datę.", "en": "Date box that opens a calendar flyout; picking a day sets the date." },
+    "TCWSFMXDatePicker": { "pl": "Selektor daty WinUI 3 z kolumnami miesiąca, dnia i roku według formatu daty systemu.", "en": "WinUI 3 date picker with month, day and year columns that follow the system date format." },
+    "TCWSFMXTimePicker": { "pl": "Selektor czasu WinUI 3 z zapętlonymi kolumnami godzin i minut oraz opcjonalną kolumną AM/PM.", "en": "WinUI 3 time picker with looping hour and minute columns and an optional AM/PM column." },
+    "TCWSFMXScrollBox": { "pl": "Kontener przewijany z paskami ScrollViewer z WinUI 3, zaokrąglonymi narożnikami i przewijaniem klawiaturą.", "en": "Scroll box with WinUI 3 ScrollViewer scroll bars, rounded corners and keyboard scrolling." },
+    "TCWSFMXTextBlock": { "pl": "Tekst tylko do odczytu WinUI 3 ze stylami typografii, zawijaniem i skracaniem.", "en": "Read-only WinUI 3 text with type ramp styles, wrapping and trimming." },
+    "TCWSFMXTrendLabel": { "pl": "Etykieta-odznaka w stylu WinUI 3 z kolorami wagi i ikonami po obu stronach.", "en": "Badge or pill label in WinUI 3 style with severity colors and icons on either side." },
+    "TCWSFMXInfoBadge": { "pl": "Mała kropka, ikona lub liczba zwracająca uwagę na przycisk lub element nawigacji.", "en": "Small dot, icon or number badge that draws attention to a button or navigation item." },
+    "TCWSFMXPanel": { "pl": "Kontener w stylu karty z zaokrąglonymi lub gładkimi narożnikami, opcjonalnym cieniem i przycinaniem.", "en": "Card-style container with rounded or smooth corners, optional shadow and child clipping." },
+    "TCWSFMXStackPanel": { "pl": "Przezroczysty kontener układający widoczne elementy pionowo lub poziomo.", "en": "Transparent container that stacks its visible children vertically or horizontally." },
+    "TCWSFMXExpander": { "pl": "Expander WinUI 3: nagłówek pokazujący lub ukrywający zawartość pod nim lub nad nim, z animacją.", "en": "WinUI 3 expander: a header that shows or hides the content below or above it, with animation." },
+    "TCWSFMXSettingsExpander": { "pl": "Karta ustawień rozwijająca dodatkowe wiersze, jak w aplikacji Ustawienia systemu Windows 11.", "en": "Settings card that rolls out additional rows, as in the Windows 11 Settings app." },
+    "TCWSFMXSettingsCard": { "pl": "Wiersz ustawień z Windows Community Toolkit: nagłówek, opis, ikona i dowolna zawartość.", "en": "Windows Community Toolkit settings row with header, description, icon and any content." },
+    "TCWSFMXInfoBar": { "pl": "Wbudowany pasek powiadomień z wagą, tytułem, komunikatem, akcją i przyciskiem zamknięcia.", "en": "Inline notification bar with severity, title, message, action and close button." },
+    "TCWSFMXTableView": { "pl": "Tabela WinUI 3 z definiowanymi kolumnami, sortowaniem, szablonami komórek i wirtualnymi wierszami.", "en": "WinUI 3 table with developer-defined columns, sorting, rich cells and virtual rows for huge data." },
+    "TCWSFMXDBTableView": { "pl": "TableView powiązany z TDataSource jak TDBGrid, z edytorem kolumn i dodawaniem pól.", "en": "TableView bound to a TDataSource like TDBGrid, with a columns editor and Add fields." },
+    "TCWSFMXListView": { "pl": "Wirtualizowana lista rysowana przez komponent, z szablonem elementu projektowanym w IDE.", "en": "Virtualized, owner-drawn list with an item template designed in the IDE." },
+    "TCWSFMXPersonPicture": { "pl": "Zdjęcie profilowe z inicjałami, grupą lub plakietką: koło, zaokrąglony prostokąt lub kwadrat.", "en": "Profile picture with initials, group or badge, as a circle, rounded rectangle or square." },
+    "TCWSFMXNavigationView": { "pl": "NavigationView WinUI 3 z trybami: lewy, kompaktowy, minimalny i górny, z podelementami i stylem Store.", "en": "WinUI 3 NavigationView with left, compact, minimal and top modes, sub items and a Store style." },
+    "TCWSFMXFrame": { "pl": "Frame WinUI 3 pokazujący każdą stronę jako osobny formularz, ze stosem nawigacji i animacją wejścia.", "en": "WinUI 3 Frame that shows each page as a separate form, with a back stack and entrance transition." },
+    "TCWSFMXPopupMenu": { "pl": "Menu kontekstowe w stylu MenuFlyout z WinUI 3, z edytorem pozycji w czasie projektowania.", "en": "Context menu in the WinUI 3 MenuFlyout style with a design-time items editor." },
+    "TCWSFMXMenuBar": { "pl": "Pasek menu WinUI 3 oparty na menu kontekstowym, ze skrótami dostępu i nawigacją klawiaturą.", "en": "WinUI 3 menu bar whose menus come from a popup menu, with access keys and keyboard navigation." },
+    "TCWSFMXCommandBar": { "pl": "Pasek poleceń WinUI 3 z poleceniami głównymi i menu przepełnienia za przyciskiem Więcej.", "en": "WinUI 3 command bar with primary commands and an overflow menu behind the More button." },
+    "TCWSFMXContentDialog": { "pl": "Niewizualne okno dialogowe WinUI 3 z warstwą przyciemniającą formularz i wyśrodkowaną kartą.", "en": "Non-visual WinUI 3 dialog with a smoke layer over the form and a centered card." },
+    "TCWSFMXTitleBar": { "pl": "Własny pasek tytułu WinUI 3 z przyciskami okna, własnymi przyciskami i menu systemowym w stylu motywu.", "en": "Custom WinUI 3 title bar with caption buttons, custom buttons and a themed system menu." },
+    "TCWSFMXToolTip": { "pl": "Komponent niewizualny zastępujący podpowiedzi kontrolek dymkami WinUI 3 na każdym formularzu.", "en": "Non-visual component that replaces control hints with WinUI 3 tooltips on every form." },
+    "TCWSFMXTrayIcon": { "pl": "Ikona w zasobniku systemowym z menu, dymkami oraz ukrywaniem, minimalizacją i startem do zasobnika.", "en": "System tray icon with a flyout menu, balloons, and hide-to-tray, minimize-to-tray and start-in-tray." },
+    "TCWSFMXAppVersion": { "pl": "Komponent niewizualny odczytujący informacje o wersji pliku wykonywalnego i formatujący je jako tekst.", "en": "Non-visual component that reads the executable's version info and formats it as text." }
+  }
+}

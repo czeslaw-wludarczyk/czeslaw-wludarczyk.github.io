@@ -1,0 +1,115 @@
+{
+  "id": "vcl",
+  "order": 1,
+  "name": "CWS VCL Components",
+  "framework": "VCL",
+  "folder": "CWStudioComponents",
+  "repo": "czeslaw-wludarczyk/CWStudio-Components-Library",
+  "branch": "master",
+  "registerUnit": "CWStudio_Reg.pas",
+  "versionFile": "CWStudio_Version.pas",
+  "readme": "README.md",
+  "iconDir": "Gfx",
+  "iconMap": {
+    "TCWSEdit": "EditBoxIcon.bmp",
+    "TCWSDatePicker": "DatePicker.bmp",
+    "TCWSProgressCircle": "CircleProgressIcon.bmp",
+    "TCWSDBGrid": "DBGrid.bmp",
+    "TCWSLabelColumn": "ColumnLabelIcon.bmp"
+  },
+  "classPrefix": "TCWS",
+  "logo": "GetIt/CWStudioComponents.png",
+  "images": [
+    { "src": "Gfx/Screenshots/demo-dark.png", "alt": { "pl": "CWStudio Components - motyw ciemny", "en": "CWStudio Components - dark theme" }, "theme": "dark" },
+    { "src": "Gfx/Screenshots/demo-light.png", "alt": { "pl": "CWStudio Components - motyw jasny", "en": "CWStudio Components - light theme" }, "theme": "light" }
+  ],
+  "video": null,
+  "download": "https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library/releases/latest",
+  "license": { "pl": "MIT (wymagane przypisanie autorstwa)", "en": "MIT (attribution required)" },
+  "tagline": {
+    "pl": "Nowoczesne komponenty VCL w stylu Windows 11 / WinUI 3 dla Delphi",
+    "en": "Modern Windows 11 / WinUI 3 styled VCL components for Delphi"
+  },
+  "facts": [
+    { "label": { "pl": "RAD Studio", "en": "RAD Studio" }, "value": { "pl": "Zalecane 11 Alexandria lub nowsze (rozwijana w 13.1)", "en": "11 Alexandria or newer recommended (developed in 13.1)" } },
+    { "label": { "pl": "Platformy", "en": "Platforms" }, "value": { "pl": "Win32, Win64", "en": "Win32, Win64" } },
+    { "label": { "pl": "System", "en": "Operating system" }, "value": { "pl": "Windows 10 lub nowszy", "en": "Windows 10 or newer" } },
+    { "label": { "pl": "Instalacja", "en": "Installation" }, "value": { "pl": "Pakiet GetIt lub ręcznie", "en": "GetIt package or manual" } }
+  ],
+  "summary": {
+    "pl": "Kontrolki VCL oparte na tokenach kolorów Fluent UI v9: przyciski, pola edycji, siatki (także bazodanowa), menu, panele i wskaźniki postępu. Motyw jasny i ciemny podąża za ustawieniem Windows, rysowanie GDI+ uwzględnia DPI monitora.",
+    "en": "VCL controls based on the Fluent UI v9 color tokens: buttons, edits, grids (including a data-aware one), menus, panels and progress indicators. The light and dark theme follows the Windows setting; GDI+ drawing is DPI-aware."
+  },
+  "requirements": {
+    "pl": [
+      "Embarcadero Delphi / RAD Studio z frameworkiem VCL. Biblioteka powstała i jest rozwijana w RAD Studio 13.1 Florence (kompilator 37.0); zalecane RAD Studio 11 Alexandria lub nowsze.",
+      "Platformy docelowe: Win32 oraz Win64.",
+      "Windows 10 lub nowszy do uruchomienia aplikacji; Windows 11 (build 22000 lub nowszy) dla pełnego wyglądu Windows 11. Na starszych systemach komponenty działają poprawnie, lecz narożniki pozostają proste.",
+      "Brak wymaganych zależności firm trzecich — pakiety linkują się wyłącznie ze standardowymi rtl i vcl.",
+      "Wymagane przypisanie autorstwa: aplikacja zawierająca komponenty CWStudio musi w widoczny sposób (np. w oknie „O programie”) podawać informację: „Ta aplikacja wykorzystuje komponenty CWStudio autorstwa Czesława Włudarczyka”."
+    ],
+    "en": [
+      "Embarcadero Delphi / RAD Studio with the VCL framework. The library was created and is developed in RAD Studio 13.1 Florence (compiler 37.0); RAD Studio 11 Alexandria or newer recommended.",
+      "Target platforms: Win32 and Win64.",
+      "Windows 10 or newer to run your application; Windows 11 (build 22000 or newer) for the full Windows 11 look. On older systems the components still work correctly, but corners stay square.",
+      "No required third-party dependencies — the packages link only against the standard rtl and vcl.",
+      "Attribution required: an application built with CWStudio components must visibly include attribution (e.g. in the About box): \"This application uses CWStudio components by Czesław Włudarczyk\"."
+    ]
+  },
+  "install": {
+    "pl": [
+      "GetIt (zalecane): pobierz plik CWStudioComponents-github.json z najnowszego wydania na GitHubie.",
+      "W RAD Studio: Tools > GetIt Package Manager > Load Local Package i wskaż pobrany plik (wymaga aktywnej subskrypcji Update Subscription).",
+      "Zaakceptuj licencję. GetIt pobierze paczkę z GitHuba, zbuduje oba pakiety dla Win32 i Win64, doda ścieżki do Library path / Browsing path i zarejestruje pakiet projektowy w IDE 32- i 64-bitowym. Zrestartuj IDE, gdy GetIt o to poprosi.",
+      "Ręcznie: otwórz grupę projektów CWStudio_Components.groupproj i zbuduj CWStudio_ComponentsRT, a potem CWStudio_ComponentsDT, dla Win32 i Win64.",
+      "Ręcznie: kliknij prawym przyciskiem CWStudio_ComponentsDT i wybierz Install — komponenty pojawią się na palecie w zakładkach CWStudio_*.",
+      "Ręcznie: w Tools > Options > Language > Delphi > Library dodaj katalog z plikami .dcu do Library path (dla każdej platformy)."
+    ],
+    "en": [
+      "GetIt (recommended): download CWStudioComponents-github.json from the latest release on GitHub.",
+      "In RAD Studio: Tools > GetIt Package Manager > Load Local Package and select the downloaded file (requires an active Update Subscription).",
+      "Accept the license. GetIt downloads the payload from GitHub, builds both packages for Win32 and Win64, adds the Library path / Browsing path entries and registers the design-time package in both the 32-bit and the 64-bit IDE. Restart the IDE when GetIt asks for it.",
+      "Manual: open the CWStudio_Components.groupproj project group and build CWStudio_ComponentsRT, then CWStudio_ComponentsDT, for Win32 and Win64.",
+      "Manual: right-click CWStudio_ComponentsDT and choose Install — the components appear on the palette under the CWStudio_* pages.",
+      "Manual: in Tools > Options > Language > Delphi > Library add the folder containing the .dcu files to the Library path (for each platform)."
+    ]
+  },
+  "code": "uses\n  CWSFluentColorsMulti;\n\nprocedure TForm1.FormCreate(Sender: TObject);\nbegin\n  RegisterThemeChange(HandleThemeChange);\n  FluentApplySystemTheme;            // auto-detect from Windows registry\n  HandleThemeChange;                 // first paint\nend;\n\nprocedure TForm1.HandleThemeChange;\nbegin\n  Color           := flNeutralBackground1;\n  Label1.Font.Color := flNeutralForeground1;\n  Invalidate;\nend;\n\nprocedure TForm1.FormDestroy(Sender: TObject);\nbegin\n  UnregisterThemeChange(HandleThemeChange);\nend;",
+  "docsDefaultAnchor": "-components",
+  "groups": {},
+  "extraComponents": [],
+  "descriptions": {
+    "TCWSShape": { "pl": "Lekka kontrolka graficzna GDI+: prostokąt, zaokrąglony prostokąt lub koło z wypełnieniem i opcjonalną ramką.", "en": "Lightweight GDI+ shape control: rectangle, rounded rectangle or circle with a fill and optional border." },
+    "TCWSAvatar": { "pl": "Awatar w kształcie koła lub prostokąta, pokazujący zdjęcie albo wyśrodkowane inicjały.", "en": "Circular, rectangular or rounded avatar showing a picture or centered initials." },
+    "TCWSCornerPanel": { "pl": "Panel z konfigurowalnymi zaokrąglonymi narożnikami i kolorową ramką.", "en": "Panel with configurable rounded corners and a colored border." },
+    "TCWSSettingsPanel": { "pl": "Klikalny panel w stylu karty z zaokrąglonym tłem GDI+ oraz zdarzeniami hover i click.", "en": "Clickable card-style container with a GDI+ rounded background and hover and click events." },
+    "TCWSOptionsPanel": { "pl": "Rozwijana karta ustawień w stylu Windows 11 z nagłówkiem i dowolną liczbą sekcji.", "en": "Windows 11 style expandable settings card with a header and any number of content sections." },
+    "TCWSButton": { "pl": "Przycisk Fluent (Primary, Neutral, Custom) z ikoną z fontu lub listy obrazów w dowolnym położeniu.", "en": "Fluent button (Primary, Neutral or Custom) with font-glyph or image-list icons placed on any side." },
+    "TCWSStoreButton": { "pl": "Przycisk w stylu Microsoft Store z opisem i animowanym wskaźnikiem aktywności.", "en": "Microsoft Store style button with a description and an animated activity indicator." },
+    "TCWSMenuButton": { "pl": "Przycisk paska bocznego (menu hamburger) z obsługą grupowania.", "en": "Sidebar (hamburger menu) button with grouping support." },
+    "TCWSRadioButton": { "pl": "Przycisk radiowy w stylu Windows 11 z wygładzonym pierścieniem i kolorami dla każdego stanu.", "en": "Windows 11 style radio button with an anti-aliased ring and dot and per-state colors." },
+    "TCWSCheckBox": { "pl": "Pole wyboru w stylu Windows 11 z zaokrąglonym wskaźnikiem i kolorami dla każdego stanu.", "en": "Windows 11 style check box with a rounded box, anti-aliased check mark and per-state colors." },
+    "TCWSSwitch": { "pl": "Przełącznik w stylu Windows 11 z charakterystyczną animacją rozciągającej się gałki.", "en": "Windows 11 style toggle switch with the characteristic stretching-knob animation." },
+    "TCWSEdit": { "pl": "Pole edycji Fluent z wbudowanymi przyciskami akcji: czyszczenie, szukanie, pokaż hasło i własne.", "en": "Fluent edit box with built-in action buttons: clear, search, password reveal and custom." },
+    "TCWSEditMask": { "pl": "Pole edycji z maską wejścia, walidacją i standardowym edytorem maski w czasie projektowania.", "en": "Edit box with an input mask, validation and the standard Input Mask Editor at design time." },
+    "TCWSComboBox": { "pl": "ComboBox z listą rozwijaną rysowaną przez GDI+, własnym paskiem przewijania i obsługą klawiatury.", "en": "ComboBox with a GDI+ drop-down, its own scroll bar and full keyboard support." },
+    "TCWSMemo": { "pl": "Wielowierszowe pole tekstowe z dyskretnymi, zanikającymi paskami przewijania w stylu Fluent.", "en": "Multi-line text box with subtle, fading Fluent scroll bars in both directions." },
+    "TCWSDatePicker": { "pl": "Wybór daty z rozwijanym kalendarzem w stylu Windows 11 oraz widokami dni, miesięcy i lat.", "en": "Date picker with a Windows 11 style drop-down calendar and day, month and year views." },
+    "TCWSProgressCircle": { "pl": "Animowany kołowy wskaźnik postępu z kątem startowym, etykietą tekstową i zaokrąglonymi końcami.", "en": "Animated circular progress indicator with a start angle, text label and rounded line caps." },
+    "TCWSProgressBar": { "pl": "Poziomy pasek postępu w stylu Windows 11 z zaokrąglonymi lub prostymi końcami i płynną animacją.", "en": "Windows 11 style horizontal progress bar with rounded or flat ends and smooth value animation." },
+    "TCWSIndicatorLoading": { "pl": "Przezroczysty, animowany wskaźnik aktywności w czterech stylach, bez własnego okna.", "en": "Transparent animated activity indicator in four styles, drawn without a window of its own." },
+    "TCWSPopupMenu": { "pl": "Menu kontekstowe w stylu Windows 11 oparte na TPopupMenu, z zaokrąglonymi rogami, cieniem i podmenu.", "en": "Windows 11 style context menu based on TPopupMenu, with rounded corners, soft shadow and submenus." },
+    "TCWSFlayoutPopupMenu": { "pl": "CommandBarFlyout z WinUI 3: poziomy pasek poleceń z listą poleceń dodatkowych.", "en": "WinUI 3 CommandBarFlyout: a horizontal command bar with an overflow list of secondary commands." },
+    "TCWSSystemMenu": { "pl": "Systemowe menu okna (Alt+Spacja, ikona paska tytułu) narysowane jako menu w stylu Windows 11.", "en": "Window system menu (Alt+Space, title bar icon) drawn as a Windows 11 style popup menu." },
+    "TCWSScrollBox": { "pl": "Przewijany kontener z pływającymi paskami przewijania w stylu Fluent, które nie zajmują miejsca.", "en": "Scrollable container with floating Fluent overlay scroll bars that do not take up space." },
+    "TCWSDimOverlay": { "pl": "Warstwa przyciemniająca formularz pod okna modalne, z wbudowanym wskaźnikiem aktywności.", "en": "Form dimming layer for modal dialogs, with a built-in activity indicator and fade animation." },
+    "TCWSAfterFormShow": { "pl": "Wywołuje zdarzenie OnAfterShow po pełnym wyrenderowaniu formularza.", "en": "Raises OnAfterShow once the form has been fully rendered." },
+    "TCWSHint": { "pl": "Zastępuje standardowy hint aplikacji dymkiem w stylu Windows 11; wystarczy jeden na formie głównej.", "en": "Replaces the application's standard hint with a Windows 11 style bubble; drop one on the main form." },
+    "TCWSListBox": { "pl": "Lista w stylu Fluent z dyskretnym, zanikającym paskiem przewijania.", "en": "Fluent list box with a discreet, fading scroll bar." },
+    "TCWSStringGrid": { "pl": "Siatka tekstowa z paskami Fluent, naprzemiennymi kolorami wierszy i zaokrąglonymi narożnikami.", "en": "Plain text grid with Fluent scroll bars, alternating row colors and rounded corners." },
+    "TCWSDBGrid": { "pl": "Siatka danych opakowująca TDBGrid: paski Fluent, sortowanie kliknięciem w nagłówek i zaznaczanie wielu rekordów.", "en": "Data grid wrapping TDBGrid with Fluent scroll bars, click-to-sort headers and multi-record selection." },
+    "TCWSLabelColumn": { "pl": "Dwukolumnowa etykieta z niezależnymi czcionkami i automatycznym przewijaniem tekstu, który się nie mieści.", "en": "Two-column label with independent fonts and automatic marquee scrolling for text that does not fit." },
+    "TCWSLabelTrend": { "pl": "Etykieta-pigułka do tagów statusu, z opcjonalną ramką i ikonami po obu stronach tekstu.", "en": "Pill-shaped badge label for status tags, with optional border and icons on either side." },
+    "TCWSShadow": { "pl": "Miękki, półprzezroczysty cień dla dowolnej kontrolki, podążający za jej kształtem i położeniem.", "en": "Soft semi-transparent shadow for any control, following its shape, size and position." }
+  }
+}
