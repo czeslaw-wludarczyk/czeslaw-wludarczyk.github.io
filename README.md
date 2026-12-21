@@ -14,6 +14,8 @@ i odświeża `data\` oraz `assets\`: wersje, listę komponentów z unitu rejestr
   albo jako `cws-site.json` w folderze biblioteki w Catalog Repository (zostanie wykryty sam).
   Karta produktu i podstrona pakietu powstają automatycznie.
 - **Dane techniczne pakietu**: pole `facts` w manifeście.
+- **Strona z paletą kolorów** (opcjonalnie): pole `palette` w manifeście, ścieżka pliku HTML względem folderu biblioteki.
+  Skrypt kopiuje go do `assets\palette\<id>.html`, a na podstronie pakietu pojawia się przycisk „Paleta kolorów”.
 - **Nowa kategoria palety**: dodaj jej polską i angielską nazwę w `catalog\groups.json`.
 
 Inny folder Catalog Repository: `Update-Catalog.bat -CatalogRepository "D:\Sciezka"`.

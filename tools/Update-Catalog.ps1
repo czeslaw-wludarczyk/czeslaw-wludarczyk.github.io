@@ -359,6 +359,20 @@ function Build-Library($m, [string]$folder, [hashtable]$groupLabels) {
         })
     }
 
+    # color palette page (optional, one self-contained html)
+    $palOut = Join-Path $AssetsDir "palette\$id.html"
+    if (Test-Path -LiteralPath $palOut) { Remove-Item -LiteralPath $palOut -Force }
+    $palette = $null
+    $palRel = [string](Get-Prop $m 'palette')
+    if ($palRel) {
+        $pp = Join-Path $folder $palRel
+        if (Test-Path -LiteralPath $pp) {
+            New-Item -ItemType Directory -Path (Split-Path $palOut) -Force | Out-Null
+            Copy-Item -LiteralPath $pp -Destination $palOut -Force
+            $palette = "assets/palette/$id.html"
+        } else { Warn "[$id] palette not found: $pp" }
+    }
+
     # logo
     $logoPath = $null
     $logo = [string](Get-Prop $m 'logo')
@@ -380,6 +394,7 @@ function Build-Library($m, [string]$folder, [hashtable]$groupLabels) {
         repo = "https://github.com/$repoSlug"
         branch = $branch
         video = $video
+        palette = $palette
         download = $dl
         code = $code
         facts = @(Get-Prop $m 'facts' | Where-Object { $_ })

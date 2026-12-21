@@ -29,13 +29,13 @@
     searchPh: 'Search by class, unit or feature', searchLabel: 'Search components', groupLabel: 'Category', startTitle: 'Installation',
     themeLabel: 'Switch theme', close: 'Close', titleHome: 'CWStudio – component packages for Delphi',
     // used only by this script
-    all: 'All', version: 'Version', download: 'Download', video: 'Video', issues: 'Report a bug', more: 'See the package',
+    all: 'All', version: 'Version', download: 'Download', video: 'Video', palette: 'Color palette', issues: 'Report a bug', more: 'See the package',
     components: 'Components', found: 'Found: {n}', none: 'No component matches these filters.',
     requirements: 'Requirements', steps: 'Steps', example: 'Example', license: 'License', zoom: 'Enlarge the screenshot'
   };
   const PL = {
     titleHome: document.title,
-    all: 'Wszystkie', version: 'Wersja', download: 'Pobierz', video: 'Film', issues: 'Zgłoś błąd', more: 'Zobacz pakiet',
+    all: 'Wszystkie', version: 'Wersja', download: 'Pobierz', video: 'Film', palette: 'Paleta kolorów', issues: 'Zgłoś błąd', more: 'Zobacz pakiet',
     components: 'Komponenty', found: 'Znaleziono: {n}', none: 'Żaden komponent nie pasuje do filtrów.',
     requirements: 'Wymagania', steps: 'Kroki', example: 'Przykład', license: 'Licencja', zoom: 'Powiększ zrzut ekranu'
   };
@@ -124,6 +124,7 @@
           el('a', { className: 'btn main', href: l.download || `${l.repo}/archive/refs/heads/${l.branch}.zip`, textContent: t('download') }),
           el('a', { className: 'btn', href: l.repo, textContent: 'GitHub' }),
           l.video && el('a', { className: 'btn', href: l.video, textContent: t('video') }),
+          l.palette && el('a', { className: 'btn', href: l.palette, textContent: t('palette') }),
           el('a', { className: 'btn', href: l.repo + '/issues', textContent: t('issues') }))),
       el('div', {},
         current && el('button', { type: 'button', className: 'shot', 'aria-label': t('zoom'), onclick: () => zoom(current) }, shotImg(current)),

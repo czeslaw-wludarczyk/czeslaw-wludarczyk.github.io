@@ -19,6 +19,7 @@
     { "src": "Gfx/Screenshots/light.png", "alt": { "pl": "Opis obrazu", "en": "Image description" }, "theme": "light" }
   ],
   "video": "https://youtu.be/XXXXXXXXXXX",
+  "palette": "Source/Theme_palette.html",
   "download": "https://github.com/github-user/RepositoryName/releases/latest",
   "license": { "pl": "MIT", "en": "MIT" },
   "tagline": { "pl": "Krótkie hasło", "en": "Short tagline" },

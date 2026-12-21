@@ -22,6 +22,7 @@
     { "src": "Docs/Images/dialog-light.png", "alt": { "pl": "TCWSFMXContentDialog z formularzem logowania", "en": "TCWSFMXContentDialog with a sign-in form" }, "theme": "light" }
   ],
   "video": "https://youtu.be/SeDfsjH6dpA",
+  "palette": "Source/CWSFMX.WinUI.Theme_palette.html",
   "license": { "pl": "MIT z wymogiem przypisania autorstwa", "en": "MIT with attribution requirement" },
   "tagline": {
     "pl": "Komponenty FireMonkey w stylu WinUI 3 / Windows 11",
@@ -31,7 +32,8 @@
     { "label": { "pl": "RAD Studio", "en": "RAD Studio" }, "value": { "pl": "13", "en": "13" } },
     { "label": { "pl": "Platformy", "en": "Platforms" }, "value": { "pl": "Win32, Win64", "en": "Win32, Win64" } },
     { "label": { "pl": "System", "en": "Operating system" }, "value": { "pl": "Windows; tło Mica od Windows 11 22H2", "en": "Windows; Mica backdrop from Windows 11 22H2" } },
-    { "label": { "pl": "Instalacja", "en": "Installation" }, "value": { "pl": "Skrypt Install.bat lub ręcznie", "en": "Install.bat script or manual" } }
+    { "label": { "pl": "Instalacja", "en": "Installation" }, "value": { "pl": "Skrypt Install.bat lub ręcznie", "en": "Install.bat script or manual" } },
+    { "label": { "pl": "Paleta kolorów", "en": "Color palette" }, "value": { "pl": "Strona HTML z tokenami motywu jasnego i ciemnego (od 1.0.25)", "en": "HTML page with the light and dark theme tokens (since 1.0.25)" } }
   ],
   "summary": {
     "pl": "Kontrolki FireMonkey odwzorowujące WinUI 3: formularz z własnym paskiem tytułu i tłem Mica, NavigationView, ContentDialog, TableView i ListView z trybem wirtualnym, pola edycji oraz selektory daty i czasu. W zestawie aplikacja demo.",

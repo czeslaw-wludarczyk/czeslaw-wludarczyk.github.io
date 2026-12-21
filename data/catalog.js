@@ -1,5 +1,5 @@
 window.CWS_CATALOG = {
-    "generated":  "2026-12-20",
+    "generated":  "2026-12-21",
     "libraries":  [
                       {
                           "id":  "vcl",
@@ -9,6 +9,7 @@ window.CWS_CATALOG = {
                           "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library",
                           "branch":  "master",
                           "video":  null,
+                          "palette":  null,
                           "download":  "https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library/releases/latest",
                           "code":  "uses\n  CWSFluentColorsMulti;\n\nprocedure TForm1.FormCreate(Sender: TObject);\nbegin\n  RegisterThemeChange(HandleThemeChange);\n  FluentApplySystemTheme;            // auto-detect from Windows registry\n  HandleThemeChange;                 // first paint\nend;\n\nprocedure TForm1.HandleThemeChange;\nbegin\n  Color           := flNeutralBackground1;\n  Label1.Font.Color := flNeutralForeground1;\n  Invalidate;\nend;\n\nprocedure TForm1.FormDestroy(Sender: TObject);\nbegin\n  UnregisterThemeChange(HandleThemeChange);\nend;",
                           "facts":  [
@@ -566,10 +567,11 @@ window.CWS_CATALOG = {
                           "id":  "fmx",
                           "name":  "CWS FMX Components",
                           "framework":  "FMX",
-                          "version":  "1.0.24",
+                          "version":  "1.0.25",
                           "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library",
                           "branch":  "master",
                           "video":  "https://youtu.be/SeDfsjH6dpA",
+                          "palette":  "assets/palette/fmx.html",
                           "download":  null,
                           "code":  "uses CWSFMX.WinUI.Form, CWSFMX.WinUI.TitleBar, CWSFMX.WinUI.Theme;\n\ntype\n  TMainForm = class(TCWSFMXFormWinUI)   // instead of TForm\n\nProgress := TCWSFMXSectionProgress.Create(Self);\nProgress.Parent := Self;\nProgress.SetBounds(16, 16, 760, 64);\nProgress.Sections.Add('New', 52);\nProgress.Sections.Add('Accepted', 27);\nProgress.Sections.Add('Reserve list', 13, TAlphaColors.Gold);\nProgress.Sections.Add('Rejected', 8);",
                           "facts":  [
@@ -611,6 +613,16 @@ window.CWS_CATALOG = {
                                             "value":  {
                                                           "pl":  "Skrypt Install.bat lub ręcznie",
                                                           "en":  "Install.bat script or manual"
+                                                      }
+                                        },
+                                        {
+                                            "label":  {
+                                                          "pl":  "Paleta kolorów",
+                                                          "en":  "Color palette"
+                                                      },
+                                            "value":  {
+                                                          "pl":  "Strona HTML z tokenami motywu jasnego i ciemnego (od 1.0.25)",
+                                                          "en":  "HTML page with the light and dark theme tokens (since 1.0.25)"
                                                       }
                                         }
                                     ],
