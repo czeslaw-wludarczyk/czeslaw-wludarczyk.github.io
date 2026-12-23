@@ -15,6 +15,7 @@ window.CWS_ICONS = (() => {
     [/^Shadow/, '<rect x="3" y="3" width="13" height="13" rx="2"/><path d="M20 8v10a2 2 0 0 1-2 2H8"/>'],
     // panels
     [/CornerPanel/, '<path d="M3 9V6a3 3 0 0 1 3-3h3M15 3h3a3 3 0 0 1 3 3v3M21 15v3a3 3 0 0 1-3 3h-3M9 21H6a3 3 0 0 1-3-3v-3"/>'],
+    [/AcrylicPanel/, '<circle cx="9" cy="9" r="6"/><rect x="8" y="9" width="13" height="11" rx="2"/><path d="M11.500 13h6M11.500 16h4"/>'],
     [/StackPanel/, '<rect x="4" y="3" width="16" height="4.500" rx="1"/><rect x="4" y="9.750" width="16" height="4.500" rx="1"/><rect x="4" y="16.500" width="16" height="4.500" rx="1"/>'],
     [/Expander|OptionsPanel/, '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M14.500 6.200l1.800 1.800 1.800-1.800M7 14h10M7 17h6"/>'],
     [/Settings(Card|Panel)/, '<rect x="2.500" y="6" width="19" height="12" rx="2"/><circle cx="7" cy="12" r="1.800"/><path d="M11 10.500h6M11 13.500h4"/>'],

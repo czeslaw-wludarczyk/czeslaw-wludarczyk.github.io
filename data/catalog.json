@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-21",
+    "generated":  "2026-12-23",
     "libraries":  [
                       {
                           "id":  "vcl",
@@ -567,7 +567,7 @@
                           "id":  "fmx",
                           "name":  "CWS FMX Components",
                           "framework":  "FMX",
-                          "version":  "1.0.25",
+                          "version":  "1.0.29",
                           "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library",
                           "branch":  "master",
                           "video":  "https://youtu.be/SeDfsjH6dpA",
@@ -1200,6 +1200,17 @@
                                                           },
                                                  "icon":  "assets/icons/fmx/TCWSFMXPanel.png",
                                                  "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library/blob/master/README.md#tcwsfmxpanel"
+                                             },
+                                             {
+                                                 "name":  "TCWSFMXAcrylicPanel",
+                                                 "group":  "CWStudio_Panels",
+                                                 "unit":  "CWSFMX.WinUI.AcrylicPanel",
+                                                 "desc":  {
+                                                              "pl":  "Panel z rozmytym i zabarwionym tłem (acrylic) wskazanej kontrolki; elementy na panelu pozostają ostre.",
+                                                              "en":  "Panel with a blurred, tinted (acrylic) view of a chosen control as its background; the controls on it stay sharp."
+                                                          },
+                                                 "icon":  "assets/icons/fmx/TCWSFMXAcrylicPanel.png",
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library/blob/master/README.md#tcwsfmxacrylicpanel"
                                              },
                                              {
                                                  "name":  "TCWSFMXStackPanel",
