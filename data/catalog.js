@@ -5,7 +5,7 @@ window.CWS_CATALOG = {
                           "id":  "vcl",
                           "name":  "CWS VCL Components",
                           "framework":  "VCL",
-                          "version":  "1.9.40",
+                          "version":  "1.9.44",
                           "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library",
                           "branch":  "master",
                           "video":  null,
