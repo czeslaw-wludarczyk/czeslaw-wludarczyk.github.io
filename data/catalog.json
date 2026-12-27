@@ -1465,7 +1465,7 @@
                           "branch":  "main",
                           "video":  null,
                           "palette":  null,
-                          "download":  null,
+                          "download":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/releases/latest",
                           "code":  "uses\n  CWS.Help.Core.Style, CWS.Help.Vcl.HelpForm;\n\nprocedure TMainForm.FormCreate(Sender: TObject);\nbegin\n  HelpManager.ContentPath := ExtractFilePath(ParamStr(0)) + 'Help';\n  HelpManager.StylePreset := hspLight;\n  HelpManager.Active := True;\n  EditName.HelpContext := 200;               // F1 opens this topic\nend;\n\nprocedure TMainForm.HelpButtonClick(Sender: TObject);\nbegin\n  HelpManager.ShowTopic('install#steps');\nend;",
                           "facts":  [
                                         {
@@ -1494,8 +1494,8 @@
                                                           "en":  "Help editor"
                                                       },
                                             "value":  {
-                                                          "pl":  "Wymaga CWS FMX Components",
-                                                          "en":  "Needs CWS FMX Components"
+                                                          "pl":  "Gotowy program w wydaniu (Win64)",
+                                                          "en":  "Ready-made program in the release (Win64)"
                                                       }
                                         },
                                         {
@@ -1525,29 +1525,33 @@
                                                "pl":  [
                                                           "RAD Studio 13 (Delphi); IDE musi być zamknięte podczas instalacji.",
                                                           "Same komponenty pomocy, z wyglądem natywnym w VCL i wbudowanym w FMX, nie wymagają żadnej innej biblioteki.",
-                                                          "Edytor pomocy oraz wygląd WinUI 3 w FMX wymagają pakietu CWS FMX Components.",
+                                                          "Gotowy edytor pomocy z wydania na GitHubie nie wymaga RAD Studio ani innych bibliotek (64-bitowy Windows).",
+                                                          "Samodzielne zbudowanie edytora oraz wygląd WinUI 3 w FMX wymagają pakietu CWS FMX Components.",
                                                           "Wygląd Fluent w VCL wymaga pakietu CWS VCL Components.",
                                                           "Wymagane przypisanie autorstwa: aplikacja używająca komponentów musi w widocznym miejscu (np. w oknie „O programie”) wymienić autora, na przykład: „Uses CWStudio components by Czesław Włudarczyk”."
                                                       ],
                                                "en":  [
                                                           "RAD Studio 13 (Delphi); the IDE must be closed during installation.",
                                                           "The help components themselves, with the native look in VCL and the built-in look in FMX, need no other library.",
-                                                          "The help editor and the WinUI 3 look in FMX need the CWS FMX Components package.",
+                                                          "The ready-made help editor from the GitHub release needs no RAD Studio and no other library (64-bit Windows).",
+                                                          "Building the editor yourself and the WinUI 3 look in FMX need the CWS FMX Components package.",
                                                           "The Fluent look in VCL needs the CWS VCL Components package.",
                                                           "Attribution required: an application that uses the components has to name the author somewhere visible, for example in its About box: \"Uses CWStudio components by Czesław Włudarczyk\"."
                                                       ]
                                            },
                           "install":  {
                                           "pl":  [
-                                                     "Dla edytora pomocy i wyglądu WinUI 3 zainstaluj najpierw CWS FMX Components, a dla wyglądu Fluent w VCL – CWS VCL Components.",
-                                                     "Pobierz lub sklonuj repozytorium do dowolnego folderu i zamknij RAD Studio.",
+                                                     "Sam edytor pomocy: pobierz CWSHelpEditor z najnowszego wydania na GitHubie, rozpakuj i uruchom.",
+                                                     "Komponenty: do zbudowania edytora i dla wyglądu WinUI 3 zainstaluj najpierw CWS FMX Components, a dla wyglądu Fluent w VCL – CWS VCL Components.",
+                                                     "Pobierz kod źródłowy (Source code) z wydania lub sklonuj repozytorium do dowolnego folderu i zamknij RAD Studio.",
                                                      "Uruchom Install.bat. Skrypt zbuduje pakiety dla Win32 i Win64, zarejestruje je w IDE, doda ścieżki bibliotek i zbuduje edytor pomocy. Części, dla których brakuje biblioteki, pominie.",
                                                      "Komponenty są na palecie w zakładce CWS Help, a edytor w menu Tools > CWS Help Editor.",
                                                      "Odinstalowanie: Install.bat -Uninstall."
                                                  ],
                                           "en":  [
-                                                     "For the help editor and the WinUI 3 look install CWS FMX Components first; for the Fluent look in VCL, CWS VCL Components.",
-                                                     "Download or clone the repository into any folder and close RAD Studio.",
+                                                     "Only the help editor: download CWSHelpEditor from the latest release on GitHub, unpack and run it.",
+                                                     "Components: to build the editor and for the WinUI 3 look install CWS FMX Components first; for the Fluent look in VCL, CWS VCL Components.",
+                                                     "Download the source code from the release or clone the repository into any folder and close RAD Studio.",
                                                      "Run Install.bat. It builds the packages for Win32 and Win64, registers them in the IDE, adds the library paths and builds the help editor. Parts whose library is missing are skipped.",
                                                      "The components are on the palette page CWS Help, the editor is in the menu Tools > CWS Help Editor.",
                                                      "To uninstall: Install.bat -Uninstall."
