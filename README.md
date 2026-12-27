@@ -1,6 +1,6 @@
 # Strona CWStudio
 
-Statyczna strona (PL/EN, motyw jasny i ciemny) prezentująca CWS VCL Components i CWS FMX Components.
+Statyczna strona (PL/EN, motyw jasny i ciemny) prezentująca CWS VCL Components, CWS FMX Components i CWSHelp.
 Nie wymaga serwera ani instalacji: wystarczy otworzyć `index.html`.
 
 ## Aktualizacja po zmianach w bibliotekach
@@ -14,6 +14,7 @@ i odświeża `data\` oraz `assets\`: wersje, listę komponentów z unitu rejestr
   albo jako `cws-site.json` w folderze biblioteki w Catalog Repository (zostanie wykryty sam).
   Karta produktu i podstrona pakietu powstają automatycznie.
 - **Dane techniczne pakietu**: pole `facts` w manifeście.
+- **Unit komponentu**: skrypt znajduje go sam; pole `units` w manifeście nadpisuje nazwę (np. klasa o tej samej nazwie w VCL i FMX).
 - **Strona z paletą kolorów** (opcjonalnie): pole `palette` w manifeście, ścieżka pliku HTML względem folderu biblioteki.
   Skrypt kopiuje go do `assets\palette\<id>.html`, a na podstronie pakietu pojawia się przycisk „Paleta kolorów”.
 - **Nowa kategoria palety**: dodaj jej polską i angielską nazwę w `catalog\groups.json`.

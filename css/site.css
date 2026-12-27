@@ -182,7 +182,7 @@ a.shot { cursor: pointer }
 .about dt { font-weight: 600; font-size: 18px }
 .about dd { margin: 4px 0 0; color: var(--soft) }
 
-.time { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 32px 0 0; padding: 0 }
+.time { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 32px 0 0; padding: 0 }
 .time li { position: relative; padding-top: 22px; border-top: 2px solid var(--line) }
 .time li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--accent) }
 .time b { display: block; font-weight: 600; font-size: 17px }

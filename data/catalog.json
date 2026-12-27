@@ -1,11 +1,11 @@
 {
-    "generated":  "2026-12-23",
+    "generated":  "2026-12-27",
     "libraries":  [
                       {
                           "id":  "vcl",
                           "name":  "CWS VCL Components",
                           "framework":  "VCL",
-                          "version":  "1.9.40",
+                          "version":  "1.9.44",
                           "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-Components-Library",
                           "branch":  "master",
                           "video":  null,
@@ -1453,6 +1453,259 @@
                                                           },
                                                  "icon":  null,
                                                  "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-FMX-Components-Library/blob/master/README.md#a-dialog-designed-as-a-form-tcwsfmxdialogform"
+                                             }
+                                         ]
+                      },
+                      {
+                          "id":  "help",
+                          "name":  "CWSHelp",
+                          "framework":  "VCL, FMX",
+                          "version":  "1.0.0",
+                          "repo":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components",
+                          "branch":  "main",
+                          "video":  null,
+                          "palette":  null,
+                          "download":  null,
+                          "code":  "uses\n  CWS.Help.Core.Style, CWS.Help.Vcl.HelpForm;\n\nprocedure TMainForm.FormCreate(Sender: TObject);\nbegin\n  HelpManager.ContentPath := ExtractFilePath(ParamStr(0)) + 'Help';\n  HelpManager.StylePreset := hspLight;\n  HelpManager.Active := True;\n  EditName.HelpContext := 200;               // F1 opens this topic\nend;\n\nprocedure TMainForm.HelpButtonClick(Sender: TObject);\nbegin\n  HelpManager.ShowTopic('install#steps');\nend;",
+                          "facts":  [
+                                        {
+                                            "label":  {
+                                                          "pl":  "RAD Studio",
+                                                          "en":  "RAD Studio"
+                                                      },
+                                            "value":  {
+                                                          "pl":  "13",
+                                                          "en":  "13"
+                                                      }
+                                        },
+                                        {
+                                            "label":  {
+                                                          "pl":  "Frameworki",
+                                                          "en":  "Frameworks"
+                                                      },
+                                            "value":  {
+                                                          "pl":  "VCL i FireMonkey",
+                                                          "en":  "VCL and FireMonkey"
+                                                      }
+                                        },
+                                        {
+                                            "label":  {
+                                                          "pl":  "Edytor pomocy",
+                                                          "en":  "Help editor"
+                                                      },
+                                            "value":  {
+                                                          "pl":  "Wymaga CWS FMX Components",
+                                                          "en":  "Needs CWS FMX Components"
+                                                      }
+                                        },
+                                        {
+                                            "label":  {
+                                                          "pl":  "Instalacja",
+                                                          "en":  "Installation"
+                                                      },
+                                            "value":  {
+                                                          "pl":  "Skrypt Install.bat lub ręcznie",
+                                                          "en":  "Install.bat script or manual"
+                                                      }
+                                        }
+                                    ],
+                          "license":  {
+                                          "pl":  "MIT z wymogiem przypisania autorstwa",
+                                          "en":  "MIT with attribution requirement"
+                                      },
+                          "tagline":  {
+                                          "pl":  "Pomoc i podręczniki w aplikacjach Delphi, pisane w Markdown",
+                                          "en":  "Help and manuals inside Delphi applications, written in Markdown"
+                                      },
+                          "summary":  {
+                                          "pl":  "Natywna przeglądarka pomocy i podręczników dla aplikacji VCL i FMX. Treść piszesz w Markdown, a komponenty pokazują ją ze spisem treści, wyszukiwaniem pełnotekstowym, kolorowaniem kodu i obsługą F1, bez przeglądarki internetowej. W zestawie edytor pomocy z podglądem na żywo.",
+                                          "en":  "Native help and manual viewer for VCL and FMX applications. You write the content in Markdown; the components show it with a contents tree, full-text search, syntax highlighting and F1 support, without a web browser. A help editor with live preview is included."
+                                      },
+                          "requirements":  {
+                                               "pl":  [
+                                                          "RAD Studio 13 (Delphi); IDE musi być zamknięte podczas instalacji.",
+                                                          "Same komponenty pomocy, z wyglądem natywnym w VCL i wbudowanym w FMX, nie wymagają żadnej innej biblioteki.",
+                                                          "Edytor pomocy oraz wygląd WinUI 3 w FMX wymagają pakietu CWS FMX Components.",
+                                                          "Wygląd Fluent w VCL wymaga pakietu CWS VCL Components.",
+                                                          "Wymagane przypisanie autorstwa: aplikacja używająca komponentów musi w widocznym miejscu (np. w oknie „O programie”) wymienić autora, na przykład: „Uses CWStudio components by Czesław Włudarczyk”."
+                                                      ],
+                                               "en":  [
+                                                          "RAD Studio 13 (Delphi); the IDE must be closed during installation.",
+                                                          "The help components themselves, with the native look in VCL and the built-in look in FMX, need no other library.",
+                                                          "The help editor and the WinUI 3 look in FMX need the CWS FMX Components package.",
+                                                          "The Fluent look in VCL needs the CWS VCL Components package.",
+                                                          "Attribution required: an application that uses the components has to name the author somewhere visible, for example in its About box: \"Uses CWStudio components by Czesław Włudarczyk\"."
+                                                      ]
+                                           },
+                          "install":  {
+                                          "pl":  [
+                                                     "Dla edytora pomocy i wyglądu WinUI 3 zainstaluj najpierw CWS FMX Components, a dla wyglądu Fluent w VCL – CWS VCL Components.",
+                                                     "Pobierz lub sklonuj repozytorium do dowolnego folderu i zamknij RAD Studio.",
+                                                     "Uruchom Install.bat. Skrypt zbuduje pakiety dla Win32 i Win64, zarejestruje je w IDE, doda ścieżki bibliotek i zbuduje edytor pomocy. Części, dla których brakuje biblioteki, pominie.",
+                                                     "Komponenty są na palecie w zakładce CWS Help, a edytor w menu Tools > CWS Help Editor.",
+                                                     "Odinstalowanie: Install.bat -Uninstall."
+                                                 ],
+                                          "en":  [
+                                                     "For the help editor and the WinUI 3 look install CWS FMX Components first; for the Fluent look in VCL, CWS VCL Components.",
+                                                     "Download or clone the repository into any folder and close RAD Studio.",
+                                                     "Run Install.bat. It builds the packages for Win32 and Win64, registers them in the IDE, adds the library paths and builds the help editor. Parts whose library is missing are skipped.",
+                                                     "The components are on the palette page CWS Help, the editor is in the menu Tools > CWS Help Editor.",
+                                                     "To uninstall: Install.bat -Uninstall."
+                                                 ]
+                                      },
+                          "images":  [
+                                         {
+                                             "src":  "assets/img/help/editor-light.png",
+                                             "alt":  {
+                                                         "pl":  "Edytor pomocy: spis treści, tekst Markdown i podgląd na żywo, motyw jasny",
+                                                         "en":  "The help editor: contents tree, Markdown text and live preview, light theme"
+                                                     },
+                                             "theme":  "light",
+                                             "width":  1242,
+                                             "height":  792
+                                         },
+                                         {
+                                             "src":  "assets/img/help/editor-dark.png",
+                                             "alt":  {
+                                                         "pl":  "Edytor pomocy, motyw ciemny",
+                                                         "en":  "The help editor, dark theme"
+                                                     },
+                                             "theme":  "dark",
+                                             "width":  1242,
+                                             "height":  792
+                                         },
+                                         {
+                                             "src":  "assets/img/help/fmxwinui-light.png",
+                                             "alt":  {
+                                                         "pl":  "FMX w stylu WinUI 3, motyw jasny",
+                                                         "en":  "FMX with the WinUI 3 look, light theme"
+                                                     },
+                                             "theme":  "light",
+                                             "width":  1082,
+                                             "height":  752
+                                         },
+                                         {
+                                             "src":  "assets/img/help/fmxwinui-dark.png",
+                                             "alt":  {
+                                                         "pl":  "FMX w stylu WinUI 3, motyw ciemny",
+                                                         "en":  "FMX with the WinUI 3 look, dark theme"
+                                                     },
+                                             "theme":  "dark",
+                                             "width":  1082,
+                                             "height":  752
+                                         },
+                                         {
+                                             "src":  "assets/img/help/vclfluent-light.png",
+                                             "alt":  {
+                                                         "pl":  "VCL w stylu Fluent, motyw jasny",
+                                                         "en":  "VCL with the Fluent look, light theme"
+                                                     },
+                                             "theme":  "light",
+                                             "width":  1082,
+                                             "height":  752
+                                         },
+                                         {
+                                             "src":  "assets/img/help/vclfluent-dark.png",
+                                             "alt":  {
+                                                         "pl":  "VCL w stylu Fluent, motyw ciemny",
+                                                         "en":  "VCL with the Fluent look, dark theme"
+                                                     },
+                                             "theme":  "dark",
+                                             "width":  1082,
+                                             "height":  752
+                                         },
+                                         {
+                                             "src":  "assets/img/help/vcl-light.png",
+                                             "alt":  {
+                                                         "pl":  "VCL z wyglądem natywnym, bez dodatkowych bibliotek",
+                                                         "en":  "VCL with the native look, no other library needed"
+                                                     },
+                                             "theme":  "light",
+                                             "width":  1042,
+                                             "height":  712
+                                         },
+                                         {
+                                             "src":  "assets/img/help/fmx-light.png",
+                                             "alt":  {
+                                                         "pl":  "FMX z wyglądem wbudowanym, bez dodatkowych bibliotek",
+                                                         "en":  "FMX with the built-in look, no other library needed"
+                                                     },
+                                             "theme":  "light",
+                                             "width":  1002,
+                                             "height":  712
+                                         }
+                                     ],
+                          "groups":  [
+                                         {
+                                             "id":  "CWS Help",
+                                             "label":  {
+                                                           "pl":  "Pomoc",
+                                                           "en":  "Help"
+                                                       }
+                                         },
+                                         {
+                                             "id":  "Looks",
+                                             "label":  {
+                                                           "pl":  "Wygląd",
+                                                           "en":  "Looks"
+                                                       }
+                                         }
+                                     ],
+                          "components":  [
+                                             {
+                                                 "name":  "TCWSHelpViewer",
+                                                 "group":  "CWS Help",
+                                                 "unit":  "CWS.Help.Vcl.Viewer, CWS.Help.Fmx.Viewer",
+                                                 "desc":  {
+                                                              "pl":  "Kontrolka pokazująca dokument Markdown: zaznaczanie i kopiowanie tekstu, powiększanie, wyszukiwanie, linki i obrazy.",
+                                                              "en":  "Control that shows a Markdown document: text selection and copy, zoom, search, links and images."
+                                                          },
+                                                 "icon":  "assets/icons/help/TCWSHelpViewer.png",
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/blob/main/README.md#tcwshelpviewer-cwshelpvclviewer-tcustomcontrol"
+                                             },
+                                             {
+                                                 "name":  "TCWSHelpContainer",
+                                                 "group":  "CWS Help",
+                                                 "unit":  "CWS.Help.Vcl.Container, CWS.Help.Fmx.Container",
+                                                 "desc":  {
+                                                              "pl":  "Gotowy panel pomocy: przeglądarka z paskiem narzędzi, spisem treści i wyszukiwaniem.",
+                                                              "en":  "Ready-made help panel: the viewer with a toolbar, contents tree and search."
+                                                          },
+                                                 "icon":  "assets/icons/help/TCWSHelpContainer.png",
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/blob/main/README.md#tcwshelpcontainer-cwshelpvclcontainer-tcustompanel"
+                                             },
+                                             {
+                                                 "name":  "TCWSHelpManager",
+                                                 "group":  "CWS Help",
+                                                 "unit":  "CWS.Help.Vcl.HelpForm, CWS.Help.Fmx.HelpForm",
+                                                 "desc":  {
+                                                              "pl":  "Niewizualny komponent otwierający okno pomocy klawiszem F1 dla HelpContext i HelpKeyword.",
+                                                              "en":  "Non-visual component that opens the help window on F1 for HelpContext and HelpKeyword."
+                                                          },
+                                                 "icon":  "assets/icons/help/TCWSHelpManager.png",
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/blob/main/README.md#tcwshelpmanager-and-tcwshelpform-cwshelpvclhelpform"
+                                             },
+                                             {
+                                                 "name":  "TCWSHelpWinUISkin",
+                                                 "group":  "Looks",
+                                                 "unit":  "CWS.Help.Fmx.WinUI",
+                                                 "desc":  {
+                                                              "pl":  "Nadaje kontrolkom FMX wygląd WinUI 3. Wymaga CWS FMX Components.",
+                                                              "en":  "Gives the FMX controls the WinUI 3 look. Needs CWS FMX Components."
+                                                          },
+                                                 "icon":  null,
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/blob/main/README.md#winui-3-look-cwshelpfmxwinui"
+                                             },
+                                             {
+                                                 "name":  "TCWSHelpFluentSkin",
+                                                 "group":  "Looks",
+                                                 "unit":  "CWS.Help.Vcl.Fluent",
+                                                 "desc":  {
+                                                              "pl":  "Nadaje kontrolkom VCL wygląd Fluent. Wymaga CWS VCL Components.",
+                                                              "en":  "Gives the VCL controls the Fluent look. Needs CWS VCL Components."
+                                                          },
+                                                 "icon":  null,
+                                                 "docs":  "https://github.com/czeslaw-wludarczyk/CWStudio-Help-Components/blob/main/README.md#fluent-look-cwshelpvclfluent"
                                              }
                                          ]
                       }

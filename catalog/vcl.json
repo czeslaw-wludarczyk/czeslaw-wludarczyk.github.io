@@ -3,7 +3,7 @@
   "order": 1,
   "name": "CWS VCL Components",
   "framework": "VCL",
-  "folder": "CWStudioComponents",
+  "folder": "CWStudio-Components-Library",
   "repo": "czeslaw-wludarczyk/CWStudio-Components-Library",
   "branch": "master",
   "registerUnit": "CWStudio_Reg.pas",

@@ -276,6 +276,7 @@ function Build-Library($m, [string]$folder, [hashtable]$groupLabels) {
         if ($e.Page -and -not $groupOrder.Contains($e.Page)) { $groupOrder.Add($e.Page) }
 
         $unit = $e.Unit
+        if (-not $unit) { $unit = [string](Get-Prop (Get-Prop $m 'units') $cls) }
         if (-not $unit) {
             if ($unitIdx.ContainsKey($cls)) { $unit = $unitIdx[$cls] } else { Warn "[$id] unit declaring $cls not found."; $unit = $null }
         }
